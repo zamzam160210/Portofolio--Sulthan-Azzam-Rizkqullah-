@@ -1,0 +1,229 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Sulthan Azzam </title>
+  <style>
+    /* ===== Reset & Base ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background: linear-gradient(white);
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* ===== Header / Navbar ===== */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 7%;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      z-index: 1000;
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 1.3rem;
+      color: #2a2a72;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+    nav a {
+      font-weight: 500;
+      color: #2a2a72;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #6c63ff; }
+
+    /* ===== Hero ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(black, gray, white);
+    }
+    .hero img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #22223b;
+    }
+    .hero h2 {
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #4a4e69;
+      margin: 0.5rem 0 1rem;
+    }
+    .hero p {
+      font-size: 1rem;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+      color: #22223b;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 1.5rem;
+      border-radius: 25px;
+      background: linear-gradient(135deg, #22223b, #4a4e69);
+      color: #fff;
+      font-weight: 600;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(135deg, #4a4e69, #6c63ff);
+    }
+
+    /* ===== Section Base ===== */
+    section { padding: 5rem 10%; }
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #22223b;
+    }
+
+    /* ===== Tentang ===== */
+    .about p {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      font-size: 1.1rem;
+      color: #4a4e69;
+    }
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+    .skill {
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      background: #f2e9e4;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #22223b;
+      border: 1px solid #ddd;
+    }
+
+    /* ===== Projek ===== */
+    .projek p {
+      text-align: center;
+      color: #4a4e69;
+      font-size: 1rem;
+    }
+
+    /* ===== Kontak ===== */
+    .contact { text-align: center; }
+    .contact p { margin: 0.5rem 0; font-size: 1.1rem; }
+    .socials {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    .socials a {
+      font-size: 1.5rem;
+      color: #4a4e69;
+      transition: color 0.3s;
+    }
+    .socials a:hover { color: #6c63ff; }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #22223b;
+      color: #f2e9e4;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      .hero img { width: 200px; height: 200px; }
+      section { padding: 3rem 5%; }
+    }
+  </style>
+  <!-- Icon (Font Awesome CDN) -->
+  <script src="https://kit.fontawesome.com/3d2d3f8a0d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Sulthan Azzam Rizkqullah</div>
+    <nav>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#projek">Projek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="https://www.upload.ee/image/18531993/a0f5cea6-7e63-4a98-aed1-fc26c3c585c7.jfif" border="0" alt="a0f5cea6-7e63-4a98-aed1-fc26c3c585c7.jfif" />
+    <h1>Sulthan Azzam Rizkqullah</h1>
+    <h2>Pelajar | Front-End Developer</h2>
+    <p>Mampu membangun website/aplikasi dengan tampilan yang menarik, responsif, dan mudah digunakan.</p>
+    <a href="#projek" class="btn">Lihat Projek Saya</a>
+  </section>
+
+  <!-- Tentang Saya -->
+  <section class="about" id="tentang">
+    <h2>Tentang Saya</h2>
+    <p>Saya adalah seorang pelajar yang sedang mendalami Front-End Development dengan passion di bidang UI/UX. Saya senang merancang antarmuka yang estetis, interaktif, serta mudah digunakan, sambil terus belajar teknologi terbaru untuk meningkatkan skill saya.</p>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">PHP</span>
+    </div>
+  </section>
+
+  <!-- Projek -->
+  <section class="projek" id="projek">
+    <h2>Project</h2>
+    <p>-</p>
+  </section>
+
+  <!-- Kontak -->
+  <section class="contact" id="kontak">
+    <h2>Hubungi Saya</h2>
+    <p>Email: <a href="mailto:zamzam160210@gmail.com">zamzam160210@gmail.com</a></p>
+    <div class="socials">
+      <a href="https://wa.me/621292270638" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://instagram.com/jaymanz" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Sulthan Azzam Rizkullah Allright Reserved.
+  </footer>
+
+</body>
+</html>
